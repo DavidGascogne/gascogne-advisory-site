@@ -273,3 +273,20 @@ footer .legal{border-top:1px solid rgba(201,169,97,.18);padding-top:20px;padding
 .cred li b{display:block;font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.1;letter-spacing:-.01em;color:var(--ink)}
 .cred li span{display:block;margin-top:6px;font-size:15.5px;line-height:1.5;color:var(--muted)}
 @media (max-width:920px){.creds{grid-template-columns:1fr}.cred .desc{min-height:0}}
+
+/* 21 Dec 2026: functions grid (home) and controls line */
+.fn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,24px)}
+.fn{border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--paper);padding:22px 22px 18px;display:flex;flex-direction:column}
+.fn p{flex:1}
+.fn h3{margin:0 0 8px;font-size:22px}
+.fn p{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.5}
+.fn ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.fn li{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-ink);padding:8px 0;border-bottom:1px solid var(--rule)}
+.fn li:last-child{border-bottom:none}
+.controls{margin:clamp(24px,3vw,36px) 0 0;padding:18px 22px;border-left:2px solid var(--gold);background:var(--white);color:var(--text);font-size:17px;line-height:1.55}
+.controls .label{display:block;margin-bottom:6px}
+.dark .step{background:var(--navy-2);border-color:#2a3350;border-top-color:var(--gold)}
+.dark .step h3{color:var(--cream)}
+.dark .step p{color:#c9cbd3}
+@media (max-width:920px){.fn-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.fn-grid{grid-template-columns:1fr}}
